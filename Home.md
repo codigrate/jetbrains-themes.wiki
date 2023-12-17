@@ -8,7 +8,7 @@
 
 <!-- Plugin description -->
 
-## Getting Started
+### Getting Started
 
 1. Install a compatible JetBrains IDE, such as IntelliJ IDEA, CLion, PyCharm, or other IntelliJ-based IDEs.
 2. Launch the IDE and open plugin settings.
@@ -17,7 +17,7 @@
    theme** in the theme dropdown. Once you have selected one of the theme options, click the OK button to apply the
    changes.
 
-## Troubleshooting
+### Troubleshooting
 
 There is a minor IntelliJ bug that you may face while updating the theme.
 So, to not have that issue, please follow the steps below:
