@@ -2,10 +2,6 @@
     <img src="https://github.com/codigrate/codigrate.github.io/blob/main/assets/third-parties/logo/jetbrains.png?raw=true" alt="Logo" width=200>
 </p>
 
-<h1 align="center">
-  Jetbrains Themes Wiki 📖
-</h1>
-
 <!-- Plugin description -->
 
 ### Getting Started
