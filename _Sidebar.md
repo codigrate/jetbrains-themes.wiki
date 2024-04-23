@@ -9,7 +9,7 @@ Nature Themes
 <!-- markdownlint-disable -->
 <table> 
    <tr>
-      <td colspan="2" align="center">
+      <td align="center">
          Light Themes ☀️
       </td>
    </tr>
@@ -23,6 +23,8 @@ Nature Themes
             </sub>
          </a>
       </td>
+   </tr>
+   <tr>
       <td align="left">
          <a href="https://plugins.jetbrains.com/plugin/22653-everest-theme">
             <img src="https://img.shields.io/jetbrains/plugin/v/22653-everest-theme.svg?label=Version&style=for-the-badge&logo=jetbrains" height="28px;" alt=""/>
@@ -43,6 +45,8 @@ Nature Themes
             </sub>
          </a>
       </td>
+   </tr>
+   <tr>
       <td align="left">
          <a href="https://plugins.jetbrains.com/plugin/22872-sakura-theme">
             <img src="https://img.shields.io/jetbrains/plugin/v/22872-sakura-theme.svg?label=Version&style=for-the-badge&logo=jetbrains" height="28px;" alt=""/>
@@ -63,6 +67,8 @@ Nature Themes
             </sub>
          </a>
       </td>
+   </tr>
+   <tr>
       <td align="left">
          <a href="https://plugins.jetbrains.com/plugin/22700-autumn-theme">
             <img src="https://img.shields.io/jetbrains/plugin/v/22700-autumn-theme.svg?label=Version&style=for-the-badge&logo=jetbrains" height="28px;" alt=""/>
@@ -74,7 +80,7 @@ Nature Themes
       </td> 
    </tr>
    <tr>
-      <td colspan="2" align="center">
+      <td align="center">
          Dark Themes 🌑
       </td>
    </tr>
@@ -88,6 +94,8 @@ Nature Themes
             </sub>
          </a>
       </td>
+   </tr>
+   <tr>
       <td align="left">
          <a href="https://plugins.jetbrains.com/plugin/22487-aurora-borealis-theme">
             <img src="https://img.shields.io/jetbrains/plugin/v/22487-aurora-borealis-theme.svg?label=Version&style=for-the-badge&logo=jetbrains" height="28px;" alt=""/>
@@ -108,6 +116,8 @@ Nature Themes
             </sub>
          </a>
       </td>
+   </tr>
+   <tr>
       <td align="left">
          <a href="https://plugins.jetbrains.com/plugin/22826-sequoia-theme">
             <img src="https://img.shields.io/jetbrains/plugin/v/22826-sequoia-theme.svg?label=Version&style=for-the-badge&logo=jetbrains" height="28px;" alt=""/>
@@ -128,6 +138,8 @@ Nature Themes
             </sub>
          </a>
       </td>
+   </tr>
+   <tr>
       <td align="left">
          <a href="https://plugins.jetbrains.com/plugin/22961-roraima-theme">
             <img src="https://img.shields.io/jetbrains/plugin/v/22961-roraima-theme.svg?label=Version&style=for-the-badge&logo=jetbrains" height="28px;" alt=""/>
