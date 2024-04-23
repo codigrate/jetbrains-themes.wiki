@@ -1,9 +1,3 @@
-<p align="center">
-    <img src="https://github.com/codigrate/codigrate.github.io/blob/main/assets/third-parties/logo/jetbrains.png?raw=true" alt="Logo" width=200>
-</p>
-
-<!-- Plugin description -->
-
 ### Getting Started
 
 1. Install a compatible JetBrains IDE, such as IntelliJ IDEA, CLion, PyCharm, or other IntelliJ-based IDEs.
