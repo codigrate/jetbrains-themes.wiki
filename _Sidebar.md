@@ -12,6 +12,9 @@ Nature Themes
       <td align="center">
          Light Themes ☀️
       </td>
+      <td align="center">
+         Dark Themes 🌑
+      </td>
    </tr>
    <tr>
       <td align="center">
@@ -20,6 +23,15 @@ Nature Themes
             <br/>
             <sub>
                <b>Everest Theme</b>
+            </sub>
+         </a>
+      </td>
+      <td align="center">
+         <a href="https://github.com/codigrate/jetbrains-themes/tree/main/nature-themes/aurora-borealis-theme">
+            <img src="https://github.com/codigrate/jetbrains-themes/blob/main/nature-themes/aurora-borealis-theme/icon.png" width="100px;" alt=""/>
+            <br/>
+            <sub>
+               <b>Aurora Borealis Theme</b>
             </sub>
          </a>
       </td>
@@ -34,35 +46,6 @@ Nature Themes
             </sub>
          </a>
       </td>
-   </tr>
-   <tr>
-      <td align="center">
-         <a href="https://github.com/codigrate/jetbrains-themes/tree/main/nature-themes/autumn-theme">
-            <img src="https://github.com/codigrate/jetbrains-themes/blob/main/nature-themes/autumn-theme/icon.png" width="100px;" alt=""/>
-            <br/>
-            <sub>
-               <b>Autumn Theme</b>
-            </sub>
-         </a>
-      </td>
-   </tr>
-   <tr>
-      <td align="center">
-         Dark Themes 🌑
-      </td>
-   </tr>
-   <tr>
-      <td align="center">
-         <a href="https://github.com/codigrate/jetbrains-themes/tree/main/nature-themes/aurora-borealis-theme">
-            <img src="https://github.com/codigrate/jetbrains-themes/blob/main/nature-themes/aurora-borealis-theme/icon.png" width="100px;" alt=""/>
-            <br/>
-            <sub>
-               <b>Aurora Borealis Theme</b>
-            </sub>
-         </a>
-      </td>
-   </tr>
-   <tr>
       <td align="center">
          <a href="https://github.com/codigrate/jetbrains-themes/tree/main/nature-themes/sequoia-theme">
             <img src="https://github.com/codigrate/jetbrains-themes/blob/main/nature-themes/sequoia-theme/icon.png" width="100px;" alt=""/>
@@ -74,6 +57,15 @@ Nature Themes
       </td>
    </tr>
    <tr>
+      <td align="center">
+         <a href="https://github.com/codigrate/jetbrains-themes/tree/main/nature-themes/autumn-theme">
+            <img src="https://github.com/codigrate/jetbrains-themes/blob/main/nature-themes/autumn-theme/icon.png" width="100px;" alt=""/>
+            <br/>
+            <sub>
+               <b>Autumn Theme</b>
+            </sub>
+         </a>
+      </td>
        <td align="center">
          <a href="https://github.com/codigrate/jetbrains-themes/tree/main/nature-themes/roraima-theme">
             <img src="https://github.com/codigrate/jetbrains-themes/blob/main/nature-themes/roraima-theme/icon.png" width="100px;" alt=""/>
